@@ -1,0 +1,11 @@
+{
+  "name": "@administratoradmin/agent-manager",
+  "version": "0.1.0",
+  "description": "Low-risk local visual manager for OpenClaw agents",
+  "type": "module",
+  "scripts": {
+    "install:plugin": "bash scripts/install-plugin.sh",
+    "update:plugin": "bash scripts/update-plugin.sh"
+  },
+  "license": "MIT"
+}
